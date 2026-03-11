@@ -92,4 +92,3 @@ class GetWeatherInfo extends StatelessWidget {
     );
   }
 }
-
